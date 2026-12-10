@@ -1,7 +1,7 @@
 {
   "name": "Sushi Count",
   "short_name": "Sushi Count",
-  "description": "Contador de peças de comida japonesa para até 4 pessoas.",
+  "description": "Contador de peças de comida japonesa para até 4 pessoas. Criado por Lorota Company.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",

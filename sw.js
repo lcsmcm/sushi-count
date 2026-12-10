@@ -1,6 +1,6 @@
 // Sushi Count: guarda o app no aparelho para funcionar sem internet.
 // Ao mudar qualquer arquivo do app, aumente a versão abaixo.
-const VERSION = 'sushi-count-v1';
+const VERSION = 'sushi-count-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'favicon-32.png'];
 
 self.addEventListener('install', e => {
